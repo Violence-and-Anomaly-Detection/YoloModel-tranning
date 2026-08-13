@@ -1,0 +1,12 @@
+ultralytics>=8.3.0
+opencv-python-headless
+albumentations
+ImageHash
+pandas
+matplotlib
+seaborn
+pyyaml
+tqdm
+scikit-learn
+requests
+Pillow
